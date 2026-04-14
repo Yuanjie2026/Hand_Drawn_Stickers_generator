@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Hand-Drawn Stickers. generator",
+  "description": "A retro-themed sticker generator that turns photos into hand-drawn stickers using Gemini AI, featuring history tracking and paste-to-upload support.",
+  "requestFramePermissions": []
+}
